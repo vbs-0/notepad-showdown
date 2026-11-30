@@ -1,0 +1,210 @@
+[
+  {
+    "variant": "assembly",
+    "label": "Assembly",
+    "apk": "assembly.apk",
+    "source": "assembly",
+    "package": "com.vbs.anotepad",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 21167,
+    "sha256": "ff2c3805d4dff5d0506876a9925c0f3f3f2ee148051f49162662fb8eb9132389",
+    "signer_sha256": "4c68b8921e40d35c78b6715d2120f47f9813c9a640774ee0324a9bc8ed71766e"
+  },
+  {
+    "variant": "assembly-opt",
+    "label": "Assembly Opt",
+    "apk": "assembly-opt.apk",
+    "source": "assembly-opt",
+    "package": "com.vbs.anotepad.fast",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 25263,
+    "sha256": "38c1942ab71a45adc2b6536d0f2e7272dcd8865b1a8c10918876b56a4fbbc1e2",
+    "signer_sha256": "2c711ace4a92f8e3749585ef9d3318d75fd1ef5c47891830324e6587392a4fea"
+  },
+  {
+    "variant": "c",
+    "label": "C",
+    "apk": "c.apk",
+    "source": "language-pack/source/native",
+    "package": "com.vbs.anotepad.c",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 25263,
+    "sha256": "a5aedbd42ef1e48d752aa86a10e425a41565eb777899624aad392bde3542d59e",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "cpp",
+    "label": "C++",
+    "apk": "cpp.apk",
+    "source": "language-pack/source/native",
+    "package": "com.vbs.anotepad.cpp",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 25263,
+    "sha256": "38d003b755ec37f20f3cdb9708f64f571ee00f7e13dc5373f8cecb35d5e1924b",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "java",
+    "label": "Java",
+    "apk": "java.apk",
+    "source": "language-pack/source/java",
+    "package": "com.vbs.anotepad.java",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [],
+    "bytes": 21067,
+    "sha256": "246daa580e15eec4dc68bbf4e1187581ec02ae069d36398d966f000068177230",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "ruby",
+    "label": "Ruby",
+    "apk": "ruby.apk",
+    "source": "language-pack/source/ruby",
+    "package": "com.vbs.anotepad.ruby",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 189103,
+    "sha256": "6acadd54f0b313c507d26b8f9dcff7232b4dfce0d5a04a91da8781d165bc2309",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "mojo",
+    "label": "Mojo",
+    "apk": "mojo.apk",
+    "source": "language-pack/source/mojo",
+    "package": "com.vbs.anotepad.mojo",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 25263,
+    "sha256": "2c698ae336f34b271195ff640e25687bbd7e9bc09f53326f2617b4a1d81b185c",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "go",
+    "label": "Go",
+    "apk": "go.apk",
+    "source": "language-pack/source/go",
+    "package": "com.vbs.anotepad.go",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 516881,
+    "sha256": "021b255c15a73340b832855dd9e59b13fee7be357a602f74b97ba98fba17b461",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "zig",
+    "label": "Zig",
+    "apk": "zig.apk",
+    "source": "language-pack/source/zig",
+    "package": "com.vbs.anotepad.zig",
+    "activity": "com.vbs.anotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 25263,
+    "sha256": "f939abd220073bd156893a628afcb4a4987f853926d735310e1a18203147c6d2",
+    "signer_sha256": "066102f30fcdb5f2660e19d73759bbd45f095ab8ad601e5608840a06be1de033"
+  },
+  {
+    "variant": "csharp",
+    "label": "C#",
+    "apk": "csharp.apk",
+    "source": "language-pack/source/csharp",
+    "package": "com.vbs.anotepad.csharp",
+    "activity": "com.vbs.anotepad.csharp.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 3196306,
+    "sha256": "189f83c00d0d6208ba1ee3be2432a2e1b78397adc320c92201f36b66cedce2ad",
+    "signer_sha256": "98c58459ed0a1c7ab41ac2357ef0db0adf6c75d487e84a8b249fdaab1c913270"
+  },
+  {
+    "variant": "kotlin",
+    "label": "Kotlin",
+    "apk": "kotlin.apk",
+    "source": "kotlin",
+    "package": "com.vbs.knotepad",
+    "activity": "com.vbs.knotepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [],
+    "bytes": 34257,
+    "sha256": "3e348af754f26ba5dda21ee470b7185c29bfae6ea0fba2a853480ef85c91831c",
+    "signer_sha256": "3dc9024923a9f4743c35e904e9d3f98f5f436ff6968efd1f5bdc31d216724e02"
+  },
+  {
+    "variant": "rust-tiny",
+    "label": "Rust no_std",
+    "apk": "rust-tiny.apk",
+    "source": "rust-tiny",
+    "package": "com.vbs.tinynotepad",
+    "activity": "android.app.NativeActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 33544,
+    "sha256": "c5334bd42f88b8229fe10a72595769d59287bd3c9604b166350ff36441c8dfcc",
+    "signer_sha256": "3dc9024923a9f4743c35e904e9d3f98f5f436ff6968efd1f5bdc31d216724e02"
+  },
+  {
+    "variant": "rust-slint",
+    "label": "Rust + Slint",
+    "apk": "rust-slint.apk",
+    "source": "rust-slint",
+    "package": "com.vbs.notepad",
+    "activity": "com.vbs.notepad.MainActivity",
+    "min_android_api": 26,
+    "native_abis": [
+      "arm64-v8a"
+    ],
+    "bytes": 7213832,
+    "sha256": "51399dfc4cdd85d444b052cc296babdb59e0d843bb70da10547a2834d8f2902e",
+    "signer_sha256": "3dc9024923a9f4743c35e904e9d3f98f5f436ff6968efd1f5bdc31d216724e02"
+  },
+  {
+    "variant": "flutter",
+    "label": "Flutter",
+    "apk": "flutter.apk",
+    "source": "flutter",
+    "package": "com.vbs.dnotepad",
+    "activity": "com.vbs.dnotepad.MainActivity",
+    "min_android_api": 24,
+    "native_abis": [
+      "arm64-v8a",
+      "armeabi-v7a",
+      "x86_64"
+    ],
+    "bytes": 16938208,
+    "sha256": "166ae5d2bad9d519acce20f8cff292a8bc4fb2abebaf3761f7e07356e8c73366",
+    "signer_sha256": "3dc9024923a9f4743c35e904e9d3f98f5f436ff6968efd1f5bdc31d216724e02"
+  }
+]

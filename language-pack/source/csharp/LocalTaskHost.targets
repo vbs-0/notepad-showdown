@@ -1,0 +1,6 @@
+<Project>
+  <UsingTask TaskName="ComputeManagedAssemblies" AssemblyFile="$(ShowdownTrimmerAssembly)" Override="true"
+             Condition="'$(ShowdownTrimmerAssembly)' != ''" />
+  <UsingTask TaskName="ILLink" AssemblyFile="$(ShowdownTrimmerAssembly)" Override="true"
+             Condition="'$(ShowdownTrimmerAssembly)' != ''" />
+</Project>

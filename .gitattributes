@@ -1,0 +1,3 @@
+# Keep signed APK bytes and third-party notice files as distributed.
+/packages/android/*.apk binary
+/language-pack/notices/*.txt -text -whitespace

@@ -12,3 +12,8 @@
 *.aab
 *.class
 __pycache__/
+!/packages/android/*.apk
+/benchmarks/runs/
+/language-pack/source/**/bin/
+/language-pack/source/**/obj/
+*.idsig
